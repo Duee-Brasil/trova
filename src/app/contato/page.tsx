@@ -55,7 +55,7 @@ export default function Contato() {
 
       <div className="grid w-full  max-w-screen-xl grid-cols-1 items-baseline gap-4 p-16 md:grid-cols-2 md:gap-16">
         <div className="gap-16">
-          <p>+55 11 97069-3793</p>
+          <p>+55 11 91527-5963</p>
           <p>+55 11 2532-7158</p>
           <p>contato@trovabrasil.com</p>
           <div className="my-4 -ml-11 flex items-center">
